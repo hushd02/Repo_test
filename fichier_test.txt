@@ -1,0 +1,1 @@
+Ceci est le fichier qui explique comment mettre des fichier en stash avant de les commit sur une nouvelle branch
